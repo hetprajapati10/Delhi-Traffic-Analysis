@@ -1,2 +1,16 @@
-# Delhi-Traffic-Analysis
-Smart Traffic Analytics Dashboard built using Streamlit and Plotly. This project analyzes traffic patterns based on time, location, weather, and congestion levels. It includes interactive visualizations like heatmaps, treemaps, and KPIs, with a modern UI inspired by Indian city landmarks for better insights and decision-making.
+# 🚦 Smart Traffic Analytics Dashboard
+
+A modern and interactive Traffic Data Analysis Dashboard built using Streamlit and Plotly.
+Analyzes traffic patterns based on time, location, weather, and congestion.
+
+## Features
+- KPI Cards
+- Time Analysis
+- Location Insights
+- Traffic & Congestion Analysis
+- Treemap & Sunburst charts
+- Dataset view & download
+
+## Run
+pip install -r requirements.txt
+streamlit run main.py
